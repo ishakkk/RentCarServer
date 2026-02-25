@@ -4,18 +4,18 @@ using RentCarServer.Application.Behaviors;
 
 namespace RentCarServer.Application;
 
-public static class RegistererService
+public static class ServiceRegisterer
 {
     public static IServiceCollection AddApplication(this IServiceCollection services)
     {
         _ = services.AddMediatR(cfr =>
         {
-            _ = cfr.RegisterServicesFromAssemblies(typeof(RegistererService).Assembly);
+            _ = cfr.RegisterServicesFromAssemblies(typeof(ServiceRegisterer).Assembly);
             _ = cfr.AddOpenBehavior(typeof(ValidationBehavior<,>));
             _ = cfr.AddOpenBehavior(typeof(ValidationBehavior<,>));
         });
 
-        _ = services.AddValidatorsFromAssembly(typeof(RegistererService).Assembly);
+        _ = services.AddValidatorsFromAssembly(typeof(ServiceRegisterer).Assembly);
         return services;
     }
 }

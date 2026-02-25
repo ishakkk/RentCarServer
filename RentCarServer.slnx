@@ -2,5 +2,6 @@
   <Folder Name="/src/">
     <Project Path="src/RentCarServer.Application/RentCarServer.Application.csproj" />
     <Project Path="src/RentCarServer.Domain/RentCarServer.Domain.csproj" />
+    <Project Path="src/RentCarServer.Infrastructure/RentCarServer.Infrastructure.csproj" Id="653b1b46-5cbd-4651-9ce9-bf965a1a2054" />
   </Folder>
 </Solution>
